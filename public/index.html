@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D 多人闖關問答</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="https://cfchen58.synology.me:3443/mp.js"></script>
+</head>
+<body>
+  <div id="three-container"></div>
+  <div id="p5-container"></div>
+
+  <div id="join-modal">
+    <div class="card">
+      <h1>3D 知識闖關冒險</h1>
+      <p>使用 <strong>WASD</strong> 或 <strong>方向鍵</strong> 移動，靠近題目柱按 <strong>空白鍵</strong> 作答，按 <strong>Enter</strong> 發送聊天。</p>
+      <div class="field">
+        <label for="nickname-input">玩家暱稱（最多 12 字）</label>
+        <input id="nickname-input" type="text" maxlength="12" placeholder="例如：小宇" />
+      </div>
+      <div class="field">
+        <label for="character-select">角色外觀</label>
+        <select id="character-select">
+          <option value="0">0 號｜天空藍先鋒</option>
+          <option value="1">1 號｜珊瑚橘探險家</option>
+          <option value="2">2 號｜薄荷綠學者</option>
+          <option value="3">3 號｜紫羅蘭法師</option>
+          <option value="4">4 號｜向日葵騎士</option>
+        </select>
+      </div>
+      <button id="join-btn" class="btn">進入遊戲</button>
+    </div>
+  </div>
+
+  <div id="chat-bar">
+    <input id="chat-input" type="text" maxlength="80" placeholder="輸入聊天訊息..." />
+    <button id="chat-send-btn" type="button">送出</button>
+  </div>
+
+  <script src="./scene.js"></script>
+  <script src="./sketch.js"></script>
+</body>
+</html>

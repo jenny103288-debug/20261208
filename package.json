@@ -1,0 +1,13 @@
+{
+  "name": "three-p5-multiplayer-server",
+  "version": "1.0.0",
+  "description": "Multiplayer game server for Three.js and p5.js using Express and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0"
+  }
+}
